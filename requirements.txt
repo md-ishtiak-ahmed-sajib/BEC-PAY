@@ -1,0 +1,7 @@
+fpdf2
+openpyxl
+pandas
+PyMuPDF
+PySide6
+pillow
+qrcode[pil]

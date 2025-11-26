@@ -25,6 +25,15 @@ dist/
 *.tmp
 *.temp
 
+# Local data inputs
+data/**/*.xlsx
+data/**/*.xls
+data/**/*.csv
+data/~$*
+
+# Generated outputs
+qr_codes/**/*.png
+slips/**/*.pdf
+
 # PyInstaller
 *.spec
-
