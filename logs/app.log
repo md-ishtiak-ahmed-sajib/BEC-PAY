@@ -1,0 +1,20 @@
+2025-11-30 16:42:34 [ERROR] Data load failed: NOT NULL constraint failed: payments.created_at
+2025-11-30 16:43:49 [ERROR] Data load failed: NOT NULL constraint failed: payments.created_at
+2025-11-30 16:47:40 [ERROR] Data load failed: NOT NULL constraint failed: payments.created_at
+2025-11-30 16:49:51 [INFO] Loaded data file: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\data\input_data(December 2025).xlsx (records: 59)
+2025-11-30 16:49:59 [INFO] Searched hall roll 241001 (status: Pay Now)
+2025-11-30 16:51:13 [INFO] Loaded data file: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\data\input_data(December 2025).xlsx (records: 59)
+2025-11-30 16:51:18 [INFO] Searched hall roll 241002 (status: Pay Now)
+2025-11-30 16:55:12 [INFO] Opened generated slip: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\slips\Slip_241002_December_2025.pdf
+2025-11-30 16:55:48 [INFO] Loaded data file: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\data\input_data(December 2025).xlsx (records: 59)
+2025-11-30 16:55:52 [INFO] Searched hall roll 241005 (status: Pay Now)
+2025-11-30 16:58:21 [INFO] Loaded data file: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\data\input_data(December 2025).xlsx (records: 59)
+2025-11-30 16:58:26 [INFO] Searched hall roll 241009 (status: Pay Now)
+2025-11-30 16:58:48 [INFO] Opened generated slip: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\slips\Slip_241009_December_2025.pdf
+2025-11-30 16:58:48 [INFO] Payment confirmed for Hall Roll 241009; slip saved to C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\slips\Slip_241009_December_2025.pdf
+2025-11-30 16:58:48 [INFO] Auto-backup created after payment 241009: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\backups\backup_December_2025_cashier1_20251130_165848.zip
+2025-11-30 17:00:22 [INFO] Loaded data file: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\data\input_data(December 2025).xlsx (records: 59)
+2025-11-30 17:00:29 [INFO] Searched hall roll 241021 (status: Pay Now)
+2025-11-30 17:00:55 [INFO] Opened generated slip: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\slips\Slip_241021_December_2025.pdf
+2025-11-30 17:00:55 [INFO] Payment confirmed for Hall Roll 241021; slip saved to C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\slips\Slip_241021_December_2025.pdf
+2025-11-30 17:00:55 [INFO] Auto-backup created after payment 241021: C:\Users\ishti\OneDrive\Documents\Python Projects\BEC PAY\backups\backup_December_2025_cashier1_20251130_170055.zip

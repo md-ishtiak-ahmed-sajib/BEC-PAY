@@ -1,0 +1,12 @@
+2025-11-30T16:42:34+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:43:49+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:47:40+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:49:52+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:51:13+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:55:48+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:58:21+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T16:58:48+06:00 | cashier1 (cashier) | payment_confirmed | hall_roll=241009 slip=None
+2025-11-30T16:58:48+06:00 | cashier1 (cashier) | backup_auto | hall_roll=241009 file=backup_December_2025_cashier1_20251130_165848.zip
+2025-11-30T17:00:22+06:00 | cashier1 (cashier) | login | User signed in
+2025-11-30T17:00:55+06:00 | cashier1 (cashier) | payment_confirmed | hall_roll=241021 slip=None
+2025-11-30T17:00:55+06:00 | cashier1 (cashier) | backup_auto | hall_roll=241021 file=backup_December_2025_cashier1_20251130_170055.zip

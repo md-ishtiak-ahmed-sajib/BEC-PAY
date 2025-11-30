@@ -1,0 +1,22 @@
+{
+  "Administrator": {
+    "password": "c1ce132ae3fe50623bb6b88d81ddd0df68f884463ff6f682511e404da55824cf",
+    "role": "admin",
+    "pin": "33ba364cf071927098a808ecdf2e874e07210f100baf9ebf70de11c041216e61"
+  },
+  "cashier1": {
+    "password": "42f7b08ce415194ceaddc75af74231e22c9da79e9feb6f45c2c9b48f7bb855e1",
+    "role": "cashier",
+    "pin": "33ba364cf071927098a808ecdf2e874e07210f100baf9ebf70de11c041216e61"
+  },
+  "cashier2": {
+    "password": "c88858a6676314172a89037f81d74038fb6bca54597160db19f3872aef1f554c",
+    "role": "cashier",
+    "pin": "33ba364cf071927098a808ecdf2e874e07210f100baf9ebf70de11c041216e61"
+  },
+  "auditor": {
+    "password": "32723c78ca271fed8ef9fab810af89c3a7c9c8e529fd1fdc0f1767f65e6aa417",
+    "role": "auditor",
+    "pin": "33ba364cf071927098a808ecdf2e874e07210f100baf9ebf70de11c041216e61"
+  }
+}

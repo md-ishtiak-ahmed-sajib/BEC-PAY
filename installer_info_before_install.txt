@@ -1,0 +1,37 @@
+BEC PAY SYSTEM – INSTALLATION INFORMATION
+Effective date: 26 November 2025
+
+What This Installer Does
+I. Installs the BEC Pay System desktop application for generating payment slips, QR codes, and maintaining updated Excel-based payment records.
+II. Creates the following working folders if they do not already exist:
+  I. assets
+  II. data
+  III. qr_codes
+  IV. slips
+
+Before You Install
+I. System requirements:
+  I. Windows 10 or later is recommended.
+  II. An internet connection is not required after installation.
+
+II. Prepare your Excel source file:
+  I. Place your Excel file in the data/ folder.
+  II. Use a filename such as: input_data(October25).xlsx.
+  III. Ensure the sheet contains at least the following columns:
+    I. Name
+    II. Hall Roll (6 digits)
+    III. Previous Due
+    IV. Bill Amount
+
+III. Close Excel files:
+  I. Make sure any open copies of the source Excel file are closed to prevent file lock conflicts during installation or the first application launch.
+
+Data and Privacy Notes
+I. All Excel data and generated outputs remain local on your machine; the application does not upload or transmit your files externally.
+II. Always review and verify generated outputs—updated_data*.xlsx, QR code images, and PDF slips—before sharing or distribution.
+
+Support and Contact
+For assistance, configuration questions, or permission-related issues, please contact your deployment’s software administrator:
+Name: Md Ishtiak Ahmed Sajib (CE-06)
+Phone: 01783889301
+Email: ishtiakahmedsajib@gmail.com

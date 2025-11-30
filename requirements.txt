@@ -1,0 +1,11 @@
+fpdf2
+openpyxl
+pandas
+PyMuPDF  # provides fitz
+PySide6
+pillow
+qrcode[pil]
+pyzbar  # optional: enables QR decoding in Verify/Reprint
+pytest  # tests
+Jinja2  # templating utilities (keep in sync with becpay/*)
+tzdata  # Windows timezone data for ZoneInfo
