@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+
+# Build and distribution artifacts
+build/
+dist/
+*.exe
+*.dll
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.whl
+
+# IDE and tooling metadata
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# Local data inputs
+data/**/*.xlsx
+data/**/*.xls
+data/**/*.csv
+data/~$*
+
+# Generated outputs
+qr_codes/**/*.png
+slips/**/*.pdf
+
+# PyInstaller
+*.spec
